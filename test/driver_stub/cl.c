@@ -177,7 +177,7 @@ CL_API_ENTRY cl_int CL_API_CALL clGetDeviceIDs(
     if (devices != NULL) {
         if (!platform_id->device) {
             platform_id->device = (cl_device_id) malloc(sizeof(struct _cl_device_id));
-            CL_INIT_OBJECT(platform_id->device, stub_platform);
+            CL_INIT_OBJECT(platform_id->device, platform_id);
         }
         devices[0] = platform_id->device;
     }
