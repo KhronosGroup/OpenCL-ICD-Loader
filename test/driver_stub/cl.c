@@ -1995,13 +1995,9 @@ clIcdGetPlatformIDsKHR(cl_uint           num_entries,
 
 #if defined(CL_ENABLE_ICD2)
         stub_platform = cliIcdCreatePlatform("ICD_LOADER_TEST_OPENCL_STUB_ICD2");
-#else
-        stub_platform = cliIcdCreatePlatform("ICD_LOADER_TEST_OPENCL_STUB");
-#endif
-
-#if defined(CL_ENABLE_ICD2)
         stub_platform_2 = cliIcdCreatePlatform("ICD_LOADER_TEST_OPENCL_STUB_ICD2_2");
 #else
+        stub_platform = cliIcdCreatePlatform("ICD_LOADER_TEST_OPENCL_STUB");
         stub_platform_2 = cliIcdCreatePlatform("ICD_LOADER_TEST_OPENCL_STUB_2");
 #endif
 
