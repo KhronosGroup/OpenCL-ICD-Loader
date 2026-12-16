@@ -2004,8 +2004,7 @@ clIcdGetPlatformIDsKHR(cl_uint           num_entries,
         initialized = CL_TRUE;
     }
 
-    if ((platforms && num_entries >2) ||
-        (platforms && num_entries <= 1) ||
+    if ((platforms && num_entries != 2) ||
         (!platforms && num_entries >= 1)) {
         result = CL_INVALID_VALUE;
         goto Done;
